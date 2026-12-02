@@ -8,7 +8,7 @@ Liste des séances de travaux pratiques
 Bac Pro CIEL, Rectorat de Poitiers
 </div>
 
-(1) Séquence LTspice 1
+(1) Séquence LTspice
 
 LTspice est un simulateur électrique qui permet d’analyser les circuits analogiques. Il est offert par la société Analog Devices. Il repose sur un logiciel libre appelé Spice développé par l’université de Californie à Berkeley (UC Berkeley). Spice signifie « Simulation Program with Integrated Circuit Emphasis ».
 
@@ -29,7 +29,7 @@ Il faut peu de temps pour apprendre à utiliser ce logiciel car il est très con
 * [TP 7 : Inductance alimentée par un courant alternatif](7 Inductance in AC Mode.pdf)
 * [TP 8 : Facteur de puissance d'une installation électrique](8 Power Factor.pdf)
 
-(2) Séquence électronique numérique 1 sur Tinkercad
+(2) Séquence "introduction à l'électronique numérique" (Tinkercad)
 
 Cette séquence introduit les apprenants aux concepts fondamentaux des circuits électroniques numériques (digital electronic circuits), c’est-à-dire les circuits qui fonctionnent en utilisant seulement deux niveaux de tension stables : un niveau bas, égal à 0 volt, qui est appelé « 0 logique » et un niveau haut, égal à la tension d’alimentation du circuit, appelé « 1 logique ».
 
@@ -84,3 +84,13 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
 * [TP 16 : Construction d'un chronomètre numérique - étape 12](Travaux Pratiques - Stopwatch - Part 12.pdf)
 * [TP 17 : Construction d'un chronomètre numérique - étape 13](Travaux Pratiques - Stopwatch - Part 13.pdf)
 * [TP 18 : Construction d'un chronomètre numérique - étape 14](Travaux Pratiques - Stopwatch - Part 14.pdf)
+
+(3) Séquence Arduino
+
+* [TP 1 : Addition de nombres binaires à l'aide du circuit intégré 74HC283](Arduino 1 - Four-Bit Adder.pdf)
+* [TP 2 : Addition et soustraction de nombres binaires à l'aide des circuits intégrés 74HC283 et 74HC86](Arduino 2 - Four-Bit Adder & Subtractor.pdf)
+
+(3) Séquence "circuits intégrés numériques"
+
+* [TP 1 : Construction d'un inverseur logique à l'aide de transistors MOSFET](Part 1 - Inverter.pdf)
+* [TP 2 : Construction de portes logiques à l'aide de transistors MOSFET](Part 2 - Logic Gates.pdf)
