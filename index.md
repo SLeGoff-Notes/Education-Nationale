@@ -90,14 +90,17 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
 * [TP 1 : Addition de nombres binaires à l'aide du circuit intégré 74HC283](Arduino 1 - Four-Bit Adder.pdf)
 * [TP 2 : Addition et soustraction de nombres binaires à l'aide des circuits intégrés 74HC283 et 74HC86](Arduino 2 - Four-Bit Adder & Subtractor.pdf)
 
-  <img src="assets/images/Logic_Gates.jpg" alt="Tables de vérité des portes logiques">
+<figure style="text-align: center;">
+  <img src="assets/images/Logic_Gates.jpg" alt="Tables de vérité des portes logiques" style="width: 60%; max-width: 100%; border-radius: 12px;">
+  <figcaption>Tables de vérité des portes logiques (atelier d'électronique, décembre 2026</figcaption>
+</figure>
 
 (4) Séquence "circuits intégrés" avec Tinkercad
 
 * [TP 1 : Construction d'un inverseur logique à l'aide de transistors MOSFET](Part 1 - Inverter.pdf)
 * [TP 2 : Construction de portes logiques à l'aide de transistors MOSFET](Part 2 - Logic Gates.pdf)
 
-(4) Séquence "circuits intégrés" avec Falstad
+(5) Séquence "circuits intégrés" avec Falstad
 
 * [TP 1 : Analyse de circuits logiques CMOS - 1ère Partie](TP1 - CMOS Logic Circuits (1).pdf)
 * [TP 1 : Analyse de circuits logiques CMOS - 2ème Partie](TP1 - CMOS Logic Circuits (2).pdf)
