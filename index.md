@@ -92,7 +92,7 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
 
 <figure style="text-align: center;">
   <img src="assets/images/Logic_Gates.jpg" alt="Tables de vérité des portes logiques" style="width: 60%; max-width: 100%; border-radius: 12px;">
-  <figcaption>Tables de vérité des portes logiques (atelier d'électronique, décembre 2026</figcaption>
+  <figcaption>Tables de vérité des portes logiques (atelier d'électronique, décembre 2026)</figcaption>
 </figure>
 
 (4) Séquence "circuits intégrés" avec Tinkercad
