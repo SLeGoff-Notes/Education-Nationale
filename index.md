@@ -8,7 +8,7 @@ Liste des séances de travaux pratiques
 Bac Pro CIEL, Rectorat de Poitiers
 </div>
 
-(1) Séquence LTspice
+(1) Séquence LTspice (pas enseignée en 2026 - 2027)
 
 LTspice est un simulateur électrique qui permet d’analyser les circuits analogiques. Il est offert par la société Analog Devices. Il repose sur un logiciel libre appelé Spice développé par l’université de Californie à Berkeley (UC Berkeley). Spice signifie « Simulation Program with Integrated Circuit Emphasis ».
 
