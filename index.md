@@ -91,7 +91,7 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
 * [TP 2 : Addition et soustraction de nombres binaires à l'aide des circuits intégrés 74HC283 et 74HC86](Arduino 2 - Four-Bit Adder & Subtractor.pdf)
 
 <figure style="text-align: center;">
-  <img src="assets/images/Logic_Gates.jpg" alt="Tables de vérité des portes logiques" style="width: 60%; max-width: 100%; border-radius: 12px;">
+  <img src="assets/images/Logic_Gates.jpg" alt="Tables de vérité des portes logiques" style="width: 70%; max-width: 100%; border-radius: 12px;">
   <figcaption>Tables de vérité des portes logiques (atelier d'électronique, décembre 2026)</figcaption>
 </figure>
 
