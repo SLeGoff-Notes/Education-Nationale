@@ -8,7 +8,7 @@ Liste des séances de travaux pratiques
 Bac Pro CIEL, Rectorat de Poitiers
 </div>
 
-<div align="left" style="font-size: 1.5em;">
+<div align="left" style="font-size: 1.5em; color: #800020;">
 (1) Séquence LTspice (pas enseignée en 2026 - 2027)
 </div>
 
