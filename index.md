@@ -8,7 +8,9 @@ Liste des séances de travaux pratiques
 Bac Pro CIEL, Rectorat de Poitiers
 </div>
 
+<div align="left" style="font-size: 1.5em;">
 (1) Séquence LTspice (pas enseignée en 2026 - 2027)
+</div>
 
 LTspice est un simulateur électrique qui permet d’analyser les circuits analogiques. Il est offert par la société Analog Devices. Il repose sur un logiciel libre appelé Spice développé par l’université de Californie à Berkeley (UC Berkeley). Spice signifie « Simulation Program with Integrated Circuit Emphasis ».
 
@@ -29,7 +31,9 @@ Il faut peu de temps pour apprendre à utiliser ce logiciel car il est très con
 * [TP 7 : Inductance alimentée par un courant alternatif](7 Inductance in AC Mode.pdf)
 * [TP 8 : Facteur de puissance d'une installation électrique](8 Power Factor.pdf)
 
+<div align="left" style="font-size: 1.5em;">
 (2) Séquence "introduction à l'électronique numérique" (Tinkercad)
+</div>
 
 Cette séquence introduit les apprenants aux concepts fondamentaux des circuits électroniques numériques (digital electronic circuits), c’est-à-dire les circuits qui fonctionnent en utilisant seulement deux niveaux de tension stables : un niveau bas, égal à 0 volt, qui est appelé « 0 logique » et un niveau haut, égal à la tension d’alimentation du circuit, appelé « 1 logique ».
 
@@ -85,22 +89,28 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
 * [TP 17 : Construction d'un chronomètre numérique - étape 13](Travaux Pratiques - Stopwatch - Part 13.pdf)
 * [TP 18 : Construction d'un chronomètre numérique - étape 14](Travaux Pratiques - Stopwatch - Part 14.pdf)
 
+<div align="left" style="font-size: 1.5em;">
 (3) Séquence Arduino
+</div>
 
 * [TP 1 : Addition de nombres binaires à l'aide du circuit intégré 74HC283](Arduino 1 - Four-Bit Adder.pdf)
 * [TP 2 : Addition et soustraction de nombres binaires à l'aide des circuits intégrés 74HC283 et 74HC86](Arduino 2 - Four-Bit Adder & Subtractor.pdf)
 
 <figure style="text-align: center;">
-  <img src="assets/images/Logic_Gates.jpg" alt="Tables de vérité des portes logiques" style="width: 70%; max-width: 100%; border-radius: 12px;">
+  <img src="assets/images/Logic_Gates.jpg" alt="Tables de vérité des portes logiques" style="width: 80%; max-width: 100%; border-radius: 12px;">
   <figcaption>Tables de vérité des portes logiques (atelier d'électronique, décembre 2026)</figcaption>
 </figure>
 
+<div align="left" style="font-size: 1.5em;">
 (4) Séquence "circuits intégrés" avec Tinkercad
+</div>
 
 * [TP 1 : Construction d'un inverseur logique à l'aide de transistors MOSFET](Part 1 - Inverter.pdf)
 * [TP 2 : Construction de portes logiques à l'aide de transistors MOSFET](Part 2 - Logic Gates.pdf)
 
+<div align="left" style="font-size: 1.5em;">
 (5) Séquence "circuits intégrés" avec Falstad
+</div>
 
 * [TP 1 : Analyse de circuits logiques CMOS - 1ère Partie](TP1 - CMOS Logic Circuits (1).pdf)
 * [TP 1 : Analyse de circuits logiques CMOS - 2ème Partie](TP1 - CMOS Logic Circuits (2).pdf)
@@ -108,3 +118,7 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
 * [TP 2 : Additions et soustractions - 1ère Partie](TP2 - Add & Sub (1).pdf)
 * [TP 2 : Additions et soustractions - 2ème Partie](TP2 - Add & Sub (2).pdf)
 * [TP 2 : Additions et soustractions - 3ème Partie](TP2 - Add & Sub (3).pdf)
+* [TP 2 : Additions et soustractions - 4ème Partie](TP2 - Add & Sub (4).pdf)
+* [TP 3 : Multiplexeurs - 1ère Partie](TP3 - MUX (1).pdf)
+* [TP 4 : Bascules et registres - 1ère Partie](TP4 - Registers (1).pdf)
+* [TP 4 : Bascules et registres - 2ème Partie](TP4 - Registers (2).pdf)
