@@ -31,7 +31,7 @@ Il faut peu de temps pour apprendre à utiliser ce logiciel car il est très con
 * [TP 7 : Inductance alimentée par un courant alternatif](7 Inductance in AC Mode.pdf)
 * [TP 8 : Facteur de puissance d'une installation électrique](8 Power Factor.pdf)
 
-<div align="left" style="font-size: 1.5em;">
+<div align="left" style="font-size: 1.5em;color: #800020;">
 (2) Séquence "introduction à l'électronique numérique" (Tinkercad)
 </div>
 
@@ -89,7 +89,7 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
 * [TP 17 : Construction d'un chronomètre numérique - étape 13](Travaux Pratiques - Stopwatch - Part 13.pdf)
 * [TP 18 : Construction d'un chronomètre numérique - étape 14](Travaux Pratiques - Stopwatch - Part 14.pdf)
 
-<div align="left" style="font-size: 1.5em;">
+<div align="left" style="font-size: 1.5em;color: #800020;">
 (3) Séquence Arduino
 </div>
 
@@ -101,14 +101,14 @@ F en hexadécimal = 15 en décimal = 1111 en binaire.
   <figcaption>Tables de vérité des portes logiques (atelier d'électronique, décembre 2026)</figcaption>
 </figure>
 
-<div align="left" style="font-size: 1.5em;">
+<div align="left" style="font-size: 1.5em;color: #800020;">
 (4) Séquence "circuits intégrés" avec Tinkercad
 </div>
 
 * [TP 1 : Construction d'un inverseur logique à l'aide de transistors MOSFET](Part 1 - Inverter.pdf)
 * [TP 2 : Construction de portes logiques à l'aide de transistors MOSFET](Part 2 - Logic Gates.pdf)
 
-<div align="left" style="font-size: 1.5em;">
+<div align="left" style="font-size: 1.5em;color: #800020;">
 (5) Séquence "circuits intégrés" avec Falstad
 </div>
 
